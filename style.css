@@ -142,6 +142,81 @@ ul {
     text-align: center;
 }
 
+/* Estilos para los botones de amigos */
+.name-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.name-list li {
+    margin: 0;
+}
+
+.boton-amigo {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border: 2px solid var(--color-primary);
+    border-radius: 25px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.boton-amigo:hover {
+    background-color: var(--color-white);
+    color: var(--color-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.boton-amigo:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilos para el botón del ganador */
+.boton-ganador {
+    background-color: #05DF05;
+    color: var(--color-white);
+    border: 3px solid #05DF05;
+    border-radius: 30px;
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: 700;
+    cursor: default;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(5, 223, 5, 0.4);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    animation: ganadorPulse 2s infinite;
+}
+
+.boton-ganador:hover {
+    background-color: #04c004;
+    border-color: #04c004;
+    box-shadow: 0 6px 16px rgba(5, 223, 5, 0.6);
+    transform: scale(1.05);
+}
+
+@keyframes ganadorPulse {
+    0% {
+        box-shadow: 0 4px 12px rgba(5, 223, 5, 0.4);
+    }
+    50% {
+        box-shadow: 0 6px 20px rgba(5, 223, 5, 0.7);
+    }
+    100% {
+        box-shadow: 0 4px 12px rgba(5, 223, 5, 0.4);
+    }
+}
+
 /* Botón de sortear título */
 .button-draw {
     display: flex;
